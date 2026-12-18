@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:30:06Z",
+  "updatedAt": "2026-12-18T01:30:41Z",
   "source": "Yahoo Finance + RSS zprávy (denní aktualizace)",
   "marketNews": [
     {
@@ -35,10 +35,6 @@
       "sector": "Technologie",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 295.95
-        },
         {
           "date": "2026-06-18",
           "close": 298.01
@@ -546,23 +542,23 @@
       ],
       "news": [
         {
-          "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
-          "link": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple?.tsrc=rss",
-          "publishedAt": "2026-12-17T01:03:00Z",
+          "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:07:50Z",
           "source": "Yahoo Finance",
           "symbol": "AAPL"
         },
         {
-          "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
-          "link": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:22:36Z",
+          "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T23:19:25Z",
           "source": "Yahoo Finance",
           "symbol": "AAPL"
         },
         {
-          "title": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
-          "link": "https://www.tikr.com/blog/opinion-apple-underperforms-in-2027-per-ed-elson-is-its-premium-multiple-finally-the-problem?ref=yahoofinance&tlnk=yf-261216-4cwpf3hp&.tsrc=rss",
-          "publishedAt": "2026-12-16T21:59:29Z",
+          "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss",
+          "publishedAt": "2026-12-17T23:07:28Z",
           "source": "Yahoo Finance",
           "symbol": "AAPL"
         }
@@ -575,10 +571,6 @@
       "sector": "Technologie",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 378.91
-        },
         {
           "date": "2026-06-18",
           "close": 379.4
@@ -1086,23 +1078,23 @@
       ],
       "news": [
         {
-          "title": "Cybersecurity experts say don't panic about recent AI announcements",
-          "link": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:52:51Z",
+          "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
+          "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T19:48:27Z",
           "source": "Yahoo Finance",
           "symbol": "MSFT"
         },
         {
-          "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-          "link": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
-          "publishedAt": "2026-12-16T20:37:48Z",
+          "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+          "link": "https://www.tikr.com/blog/return-on-invested-capital-moves-to-the-forefront-in-2027-per-eric-sheridan-meta-and-microsoft-have-to-show-it?ref=yahoofinance&tlnk=yf-261217-p824mpcc&.tsrc=rss",
+          "publishedAt": "2026-12-17T23:02:27Z",
           "source": "Yahoo Finance",
           "symbol": "MSFT"
         },
         {
-          "title": "Energy watchdog Ofgem targeted by cyber attack",
-          "link": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T20:15:40Z",
+          "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:53:50Z",
           "source": "Yahoo Finance",
           "symbol": "MSFT"
         }
@@ -1115,10 +1107,6 @@
       "sector": "Polovodiče",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 204.65
-        },
         {
           "date": "2026-06-18",
           "close": 210.69
@@ -1626,23 +1614,23 @@
       ],
       "news": [
         {
-          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-          "link": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:21:54Z",
+          "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+          "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+          "publishedAt": "2026-12-18T01:01:53Z",
           "source": "Yahoo Finance",
           "symbol": "NVDA"
         },
         {
-          "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-          "link": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
-          "publishedAt": "2026-12-17T02:17:00Z",
+          "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:29:22Z",
           "source": "Yahoo Finance",
           "symbol": "NVDA"
         },
         {
-          "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
-          "link": "https://www.fool.com/investing/2026/12/16/nvidia-finally-filed-its-10-q-could-it-could-kickstart-a-rally-to-end-2026/?.tsrc=rss",
-          "publishedAt": "2026-12-17T02:10:02Z",
+          "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+          "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:26:01Z",
           "source": "Yahoo Finance",
           "symbol": "NVDA"
         }
@@ -1655,10 +1643,6 @@
       "sector": "Technologie",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 363.79
-        },
         {
           "date": "2026-06-18",
           "close": 368.03
@@ -2166,23 +2150,23 @@
       ],
       "news": [
         {
-          "title": "How Investors May Respond To Google (GOOGL) FTC Privacy Settlement",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-google-googl-021108586.html?.tsrc=rss",
-          "publishedAt": "2026-12-17T02:11:08Z",
+          "title": "Could Applied Digital Actually Climb 55%? Or Is Wells Fargo Totally Wrong?",
+          "link": "https://www.tikr.com/blog/could-applied-digital-actually-climb-55-or-is-wells-fargo-totally-wrong?ref=yahoofinance&tlnk=yf-261217-7cfh2wqv&.tsrc=rss",
+          "publishedAt": "2026-12-18T00:50:18Z",
           "source": "Yahoo Finance",
           "symbol": "GOOGL"
         },
         {
-          "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
-          "link": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex?.tsrc=rss",
-          "publishedAt": "2026-12-17T01:21:36Z",
+          "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:29:22Z",
           "source": "Yahoo Finance",
           "symbol": "GOOGL"
         },
         {
-          "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
-          "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:20:02Z",
+          "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+          "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:26:01Z",
           "source": "Yahoo Finance",
           "symbol": "GOOGL"
         }
@@ -2195,10 +2179,6 @@
       "sector": "E-commerce",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 237.5
-        },
         {
           "date": "2026-06-18",
           "close": 244.39
@@ -2706,23 +2686,23 @@
       ],
       "news": [
         {
-          "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
-          "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:20:02Z",
+          "title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
+          "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:21:34Z",
           "source": "Yahoo Finance",
           "symbol": "AMZN"
         },
         {
-          "title": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
-          "link": "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss",
-          "publishedAt": "2026-12-16T22:40:19Z",
+          "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+          "link": "https://finance.yahoo.com/economy/policy/articles/amazon-faces-nyc-delivery-curbs-232854571.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T23:28:54Z",
           "source": "Yahoo Finance",
           "symbol": "AMZN"
         },
         {
-          "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
-          "link": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T21:32:18Z",
+          "title": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
+          "link": "https://www.tikr.com/blog/amazons-mix-of-enterprise-frontier-models-and-custom-chips-is-underappreciated-by-the-market-per-eric-sheridan-time-to-buy?ref=yahoofinance&tlnk=yf-261217-cpj446gr&.tsrc=rss",
+          "publishedAt": "2026-12-17T23:13:59Z",
           "source": "Yahoo Finance",
           "symbol": "AMZN"
         }
@@ -2735,10 +2715,6 @@
       "sector": "Technologie",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 567.58
-        },
         {
           "date": "2026-06-18",
           "close": 577.22
@@ -3246,23 +3222,23 @@
       ],
       "news": [
         {
-          "title": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
-          "link": "https://finance.yahoo.com/energy/articles/metas-data-center-richland-parish-005000384.html?.tsrc=rss",
-          "publishedAt": "2026-12-17T00:50:00Z",
+          "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
+          "link": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:23:05Z",
           "source": "Yahoo Finance",
           "symbol": "META"
         },
         {
-          "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
-          "publishedAt": "2026-12-17T00:34:19Z",
+          "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+          "link": "https://www.tikr.com/blog/return-on-invested-capital-moves-to-the-forefront-in-2027-per-eric-sheridan-meta-and-microsoft-have-to-show-it?ref=yahoofinance&tlnk=yf-261217-p824mpcc&.tsrc=rss",
+          "publishedAt": "2026-12-17T23:02:27Z",
           "source": "Yahoo Finance",
           "symbol": "META"
         },
         {
-          "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-          "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2?.tsrc=rss",
-          "publishedAt": "2026-12-17T00:03:00Z",
+          "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+          "link": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:34:52Z",
           "source": "Yahoo Finance",
           "symbol": "META"
         }
@@ -3275,10 +3251,6 @@
       "sector": "Automobilový průmysl",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 396.38
-        },
         {
           "date": "2026-06-18",
           "close": 400.49
@@ -3786,23 +3758,23 @@
       ],
       "news": [
         {
-          "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-          "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
-          "publishedAt": "2026-12-17T02:17:22Z",
+          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/?.tsrc=rss",
+          "publishedAt": "2026-12-17T23:20:02Z",
           "source": "Yahoo Finance",
           "symbol": "TSLA"
         },
         {
-          "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
-          "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/?.tsrc=rss",
-          "publishedAt": "2026-12-17T01:51:40Z",
+          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+          "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:33:00Z",
           "source": "Yahoo Finance",
           "symbol": "TSLA"
         },
         {
-          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-          "link": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T22:30:49Z",
+          "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
+          "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:30:08Z",
           "source": "Yahoo Finance",
           "symbol": "TSLA"
         }
@@ -3815,10 +3787,6 @@
       "sector": "Polovodiče",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 512.48
-        },
         {
           "date": "2026-06-18",
           "close": 537.37
@@ -4326,23 +4294,23 @@
       ],
       "news": [
         {
-          "title": "Trump Floats More Chip Exports to China: How to Play AMD Stock Here",
-          "link": "https://www.barchart.com/story/news/9316882/trump-floats-more-chip-exports-to-china-how-to-play-amd-stock-here?.tsrc=rss",
-          "publishedAt": "2026-12-16T20:08:43Z",
+          "title": "Could Nvidia be 'dead money' for a while?",
+          "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T18:12:34Z",
           "source": "Yahoo Finance",
           "symbol": "AMD"
         },
         {
-          "title": "Why Advanced Micro Devices Stock Is Up Today",
-          "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:55:01Z",
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:44:01Z",
           "source": "Yahoo Finance",
           "symbol": "AMD"
         },
         {
-          "title": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-stocks-rise-trump-180131234.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:01:31Z",
+          "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T20:15:28Z",
           "source": "Yahoo Finance",
           "symbol": "AMD"
         }
@@ -4355,10 +4323,6 @@
       "sector": "Polovodiče",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 121.1
-        },
         {
           "date": "2026-06-18",
           "close": 133.99
@@ -4866,23 +4830,23 @@
       ],
       "news": [
         {
-          "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T16:57:41Z",
+          "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+          "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:26:01Z",
           "source": "Yahoo Finance",
           "symbol": "INTC"
         },
         {
-          "title": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
-          "link": "https://finance.yahoo.com/technology/articles/bechtel-complete-intels-arizona-chipmaking-150000491.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T15:00:00Z",
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:44:01Z",
           "source": "Yahoo Finance",
           "symbol": "INTC"
         },
         {
-          "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
-          "link": "https://finance.yahoo.com/technology/articles/intel-corporation-intc-positioned-meet-145940618.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T14:59:40Z",
+          "title": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
+          "link": "https://www.constructiondive.com/news/intel-bechtel-arizona-semiconductor-fab/886249/?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:34:05Z",
           "source": "Yahoo Finance",
           "symbol": "INTC"
         }
@@ -4895,10 +4859,6 @@
       "sector": "Média a streaming",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 76.96
-        },
         {
           "date": "2026-06-18",
           "close": 77.38
@@ -5406,23 +5366,23 @@
       ],
       "news": [
         {
-          "title": "Netflix has a subscriber problem that Amazon Prime avoids",
-          "link": "https://www.thestreet.com/technology/netflix-has-a-subscriber-problem-that-amazon-prime-avoids?.tsrc=rss",
-          "publishedAt": "2026-12-17T00:37:00Z",
+          "title": "Netflix confirms deal for World Cup US broadcasting rights",
+          "link": "https://finance.yahoo.com/media-advertising/articles/netflix-confirms-deal-world-cup-230330555.html?.tsrc=rss",
+          "publishedAt": "2026-12-18T01:11:33Z",
           "source": "Yahoo Finance",
           "symbol": "NFLX"
         },
         {
-          "title": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
-          "link": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7&.tsrc=rss",
-          "publishedAt": "2026-12-16T16:32:52Z",
+          "title": "What Would A Netflix-NBCU Combination Look Like?",
+          "link": "https://www.mediapost.com/publications/article/420045/what-would-a-netflix-nbcu-combination-look-like.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T17:32:50Z",
           "source": "Yahoo Finance",
           "symbol": "NFLX"
         },
         {
-          "title": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-vs-nflx-stock-better-154002259.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T15:40:02Z",
+          "title": "Barron’s Says Netflix’s 55% Plunge Is a Buying Opportunity. Is It Right?",
+          "link": "https://247wallst.com/investing/2026/12/17/barrons-says-netflixs-55-plunge-is-a-buying-opportunity-is-it-right/?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:20:09Z",
           "source": "Yahoo Finance",
           "symbol": "NFLX"
         }
@@ -5435,10 +5395,6 @@
       "sector": "Finance",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 333.46
-        },
         {
           "date": "2026-06-18",
           "close": 325.22
@@ -5946,23 +5902,23 @@
       ],
       "news": [
         {
-          "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
-          "link": "https://www.ibtimes.com/justice-department-five-banks-political-religious-debanking-3810983?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:43:02Z",
+          "title": "Cytek Biosciences to present at the 45th Annual J.P. Morgan Healthcare Conference",
+          "link": "https://finance.yahoo.com/healthcare/articles/cytek-biosciences-present-45th-annual-213000604.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:30:00Z",
           "source": "Yahoo Finance",
           "symbol": "JPM"
         },
         {
-          "title": "How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-risks-jpmorgan-chase-jpm-231808631.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:18:08Z",
+          "title": "Regeneron Announces Presentation at the 45th Annual J.P. Morgan Healthcare Conference",
+          "link": "https://finance.yahoo.com/healthcare/articles/regeneron-announces-presentation-45th-annual-210500254.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:05:00Z",
           "source": "Yahoo Finance",
           "symbol": "JPM"
         },
         {
-          "title": "Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk",
-          "link": "https://247wallst.com/personal-finance/2026/12/16/dave-ramsey-warns-about-sports-betting-as-jpmorgan-report-links-legalization-to-25-higher-bankruptcy-risk/?.tsrc=rss",
-          "publishedAt": "2026-12-16T23:07:03Z",
+          "title": "GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference",
+          "link": "https://finance.yahoo.com/healthcare/articles/grail-present-j-p-morgan-210200325.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:02:00Z",
           "source": "Yahoo Finance",
           "symbol": "JPM"
         }
@@ -5975,10 +5931,6 @@
       "sector": "Finance",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 330.38
-        },
         {
           "date": "2026-06-18",
           "close": 327.24
@@ -6486,23 +6438,23 @@
       ],
       "news": [
         {
+          "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027",
+          "link": "https://www.fool.com/investing/2026/12/17/3-stocks-i-d-buy-without-hesitation-even-if-the-market-crashes-in-2027/?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:00:00Z",
+          "source": "Yahoo Finance",
+          "symbol": "V"
+        },
+        {
+          "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:15:00Z",
+          "source": "Yahoo Finance",
+          "symbol": "V"
+        },
+        {
           "title": "A Billion Reasons to Tap: Visa Tap to Phone Surpasses 1 Billion Transactions Globally",
           "link": "https://finance.yahoo.com/small-business/articles/billion-reasons-tap-visa-tap-130000319.html?.tsrc=rss",
           "publishedAt": "2026-12-16T20:30:00Z",
-          "source": "Yahoo Finance",
-          "symbol": "V"
-        },
-        {
-          "title": "Keyfactor Unveils \"The Road to Cryptographic Resilience\" Docuseries, to Guide the Market from Awareness to Action",
-          "link": "https://finance.yahoo.com/technology/ai/articles/keyfactor-unveils-road-cryptographic-resilience-140000776.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T14:00:00Z",
-          "source": "Yahoo Finance",
-          "symbol": "V"
-        },
-        {
-          "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
-          "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/?.tsrc=rss",
-          "publishedAt": "2026-12-16T13:47:29Z",
           "source": "Yahoo Finance",
           "symbol": "V"
         }
@@ -6515,10 +6467,6 @@
       "sector": "Konglomerát",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 491.28
-        },
         {
           "date": "2026-06-18",
           "close": 489.46
@@ -7026,23 +6974,23 @@
       ],
       "news": [
         {
-          "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-          "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss",
-          "publishedAt": "2026-12-17T01:20:02Z",
+          "title": "5 Best Stocks to Buy With $1,000 Heading Into 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-1-012138426.html?.tsrc=rss",
+          "publishedAt": "2026-12-18T01:21:38Z",
           "source": "Yahoo Finance",
           "symbol": "BRK-B"
         },
         {
-          "title": "Berkshire Hathaway Spent $8.5 Billion on This Homebuilder Stock. Then It Doubled Down on Another.",
-          "link": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-spent-usd8-5-billion-on-this-homebuilder-stock-then-it-doubled-down-on-another/?.tsrc=rss",
-          "publishedAt": "2026-12-16T22:50:02Z",
+          "title": "Todd Combs reveals his 10-stock rule at Warren Buffett’s firm",
+          "link": "https://www.thestreet.com/investing/todd-combs-reveals-his-10-stock-rule-at-warren-buffetts-firm?.tsrc=rss",
+          "publishedAt": "2026-12-18T00:17:00Z",
           "source": "Yahoo Finance",
           "symbol": "BRK-B"
         },
         {
-          "title": "Warren Buffett Built a Lifetime of Wealth Using Compound Earnings. Here's How Investors Can Do the Same.",
-          "link": "https://www.fool.com/investing/2026/12/16/warren-buffett-built-a-lifetime-of-wealth-using-compound-earnings-heres-how-investors-can-do-the-same/?.tsrc=rss",
-          "publishedAt": "2026-12-16T22:50:02Z",
+          "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+          "link": "https://finance.yahoo.com/m/fc695bb3-e466-34d9-9280-8a45197801cf/buffett%E2%80%99s-death-brings-change.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:57:00Z",
           "source": "Yahoo Finance",
           "symbol": "BRK-B"
         }
@@ -7055,10 +7003,6 @@
       "sector": "Zdravotnictví",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 234.2
-        },
         {
           "date": "2026-06-18",
           "close": 228.39
@@ -7566,23 +7510,23 @@
       ],
       "news": [
         {
-          "title": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
-          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-host-investor-conference-213000070.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T21:30:00Z",
+          "title": "Nanobiotix Provides Operational Update and Next Steps for the JNJ-1900 (NBTXR3) Development Program",
+          "link": "https://finance.yahoo.com/healthcare/articles/nanobiotix-provides-operational-next-steps-223600260.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:36:00Z",
           "source": "Yahoo Finance",
           "symbol": "JNJ"
         },
         {
-          "title": "Johnson & Johnson (JNJ) Reports Positive Early Data In Rare Blood Cancers",
-          "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-reports-positive-191344060.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T19:13:44Z",
+          "title": "Home Depot or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+          "link": "https://www.tikr.com/blog/home-depot-or-johnson-johnson-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261217-f5v55rqp&.tsrc=rss",
+          "publishedAt": "2026-12-17T20:21:13Z",
           "source": "Yahoo Finance",
           "symbol": "JNJ"
         },
         {
-          "title": "Johnson & Johnson Is Up 21% in a Year. Morgan Stanley Sees Another 21%",
-          "link": "https://www.tikr.com/blog/johnson-johnson-is-up-19-in-a-year-morgan-stanley-sees-another-21?ref=yahoofinance&tlnk=yf-261216-6xjvx345&.tsrc=rss",
-          "publishedAt": "2026-12-16T19:07:37Z",
+          "title": "Drugmakers, Medical Device Makers and Health Insurers: The Monthly Income From $350,000 in Health Care Dividend Stocks",
+          "link": "https://247wallst.com/personal-finance/2026/12/17/drugmakers-medical-device-makers-and-health-insurers-the-monthly-income-from-350000-in-health-care-dividend-stocks/?.tsrc=rss",
+          "publishedAt": "2026-12-17T18:47:44Z",
           "source": "Yahoo Finance",
           "symbol": "JNJ"
         }
@@ -7595,10 +7539,6 @@
       "sector": "Zdravotnictví",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 399.53
-        },
         {
           "date": "2026-06-18",
           "close": 400.96
@@ -8106,23 +8046,23 @@
       ],
       "news": [
         {
-          "title": "UnitedHealth's 2027 Targets Mark 'Solid' Starting Point, Truist Says",
-          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-2027-targets-mark-190105593.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T19:01:05Z",
+          "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "link": "https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/?.tsrc=rss",
+          "publishedAt": "2026-12-17T17:50:02Z",
           "source": "Yahoo Finance",
           "symbol": "UNH"
         },
         {
-          "title": "UnitedHealth Sees 2027 Earnings Above $23.50, Ahead of Wall Street",
-          "link": "https://247wallst.com/investing/2026/12/16/unitedhealth-sees-2027-earnings-above-23-50-ahead-of-wall-street/?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:25:16Z",
+          "title": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
+          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:54:18Z",
           "source": "Yahoo Finance",
           "symbol": "UNH"
         },
         {
-          "title": "UnitedHealth Stocks Edge Lower as 2027 Revenue Outlook Trails Estimates",
-          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-stocks-edge-lower-2027-181444924.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:14:44Z",
+          "title": "UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?",
+          "link": "https://www.tikr.com/blog/unitedhealth-expects-about-8-billion-of-returns-from-3-6-billion-of-ai-says-its-cfo-cue-margin-recovery?ref=yahoofinance&tlnk=yf-261217-hhmqpp7w&.tsrc=rss",
+          "publishedAt": "2026-12-17T14:46:52Z",
           "source": "Yahoo Finance",
           "symbol": "UNH"
         }
@@ -8135,10 +8075,6 @@
       "sector": "Spotřební zboží",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 79.93
-        },
         {
           "date": "2026-06-18",
           "close": 79.39
@@ -8646,23 +8582,23 @@
       ],
       "news": [
         {
-          "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-collected-212-191056478.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T19:10:56Z",
+          "title": "If a Bear Market Comes, These Consumer Staples Dividend Stocks Are the Safe Place to Be",
+          "link": "https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:00:52Z",
           "source": "Yahoo Finance",
           "symbol": "KO"
         },
         {
-          "title": "PepsiCo Is Down 3.4% in 2026 While Coca-Cola Gained 35%. Now Its Board Is Weighing a New CEO",
-          "link": "https://www.tikr.com/blog/pepsico-is-down-2-4-in-2026-while-coca-cola-gained-35-now-its-board-is-weighing-a-new-ceo?ref=yahoofinance&tlnk=yf-261216-24hrw5wg&.tsrc=rss",
-          "publishedAt": "2026-12-16T15:36:57Z",
+          "title": "A new era for markets, in motion. Here's to the community that made 2026 a great one.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/era-markets-motion-heres-community-202600533.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T20:26:00Z",
           "source": "Yahoo Finance",
           "symbol": "KO"
         },
         {
-          "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
-          "link": "https://247wallst.com/investing/2026/12/16/the-5-days-of-dividends-day-3-defensive-dividend-stocks-for-the-new-year/?.tsrc=rss",
-          "publishedAt": "2026-12-16T14:39:48Z",
+          "title": "I Bonds Offer Their Highest Fixed Rate in 20 Years but Dividend Stocks Have a Different Advantage",
+          "link": "https://247wallst.com/investing/2026/12/17/i-bonds-offer-their-highest-fixed-rate-in-20-years-but-dividend-stocks-have-a-different-advantage/?.tsrc=rss",
+          "publishedAt": "2026-12-17T15:47:44Z",
           "source": "Yahoo Finance",
           "symbol": "KO"
         }
@@ -8675,10 +8611,6 @@
       "sector": "Maloobchod",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 118.13
-        },
         {
           "date": "2026-06-18",
           "close": 117.18
@@ -9186,23 +9118,23 @@
       ],
       "news": [
         {
-          "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
-          "link": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T16:07:03Z",
+          "title": "Creator Advertising Rollout Might Change The Case For Investing In Walmart (WMT)",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/creator-advertising-rollout-might-change-231846710.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T23:18:46Z",
           "source": "Yahoo Finance",
           "symbol": "WMT"
         },
         {
-          "title": "Walmart completes over 25 rapid store remodels",
-          "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/?.tsrc=rss",
-          "publishedAt": "2026-12-16T16:37:00Z",
+          "title": "Why Walmart is throwing its weight behind ‘pay by bank’",
+          "link": "https://www.americanbanker.com/payments/news/why-walmart-is-throwing-its-weight-behind-pay-by-bank?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:08:45Z",
           "source": "Yahoo Finance",
           "symbol": "WMT"
         },
         {
-          "title": "Burger King Becomes First Burger QSR to Join Walmart’s Restaurant Delivery Offering",
-          "link": "https://www.qsrmagazine.com/story/burger-king-becomes-first-burger-qsr-to-join-walmarts-restaurant-delivery-offering/?.tsrc=rss",
-          "publishedAt": "2026-12-16T14:29:32Z",
+          "title": "Walmart Closes Measurement Loop",
+          "link": "https://www.mediapost.com/publications/article/420173/walmart-closes-measurement-loop.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T15:50:10Z",
           "source": "Yahoo Finance",
           "symbol": "WMT"
         }
@@ -9215,10 +9147,6 @@
       "sector": "Energetika",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 140.74
-        },
         {
           "date": "2026-06-18",
           "close": 137.81
@@ -9726,6 +9654,13 @@
       ],
       "news": [
         {
+          "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
+          "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:08:57Z",
+          "source": "Yahoo Finance",
+          "symbol": "XOM"
+        },
+        {
           "title": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-2030-plan-reason-012000669.html?.tsrc=rss",
           "publishedAt": "2026-12-15T01:20:00Z",
@@ -9733,16 +9668,9 @@
           "symbol": "XOM"
         },
         {
-          "title": "3 ETFs That Hold ExxonMobil In Very Different Ways",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-exxonmobil-very-181251274.html?.tsrc=rss",
-          "publishedAt": "2026-12-14T18:12:51Z",
-          "source": "Yahoo Finance",
-          "symbol": "XOM"
-        },
-        {
-          "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html?.tsrc=rss",
-          "publishedAt": "2026-12-11T20:19:37Z",
+          "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T21:45:04Z",
           "source": "Yahoo Finance",
           "symbol": "XOM"
         }
@@ -9755,10 +9683,6 @@
       "sector": "Energetika",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-16",
-          "close": 1207.0
-        },
         {
           "date": "2026-06-17",
           "close": 1199.0
@@ -10262,27 +10186,31 @@
         {
           "date": "2026-12-15",
           "close": 1294.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1300.0
         }
       ],
       "news": [
         {
-          "title": "European Value Stocks With Strong Balance Sheets Investors May Be Missing",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/european-value-stocks-strong-balance-021332058.html?.tsrc=rss",
-          "publishedAt": "2026-12-17T02:13:32Z",
+          "title": "Nextensa creates new subscription right plan",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nextensa-creates-subscription-plan-165500246.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:55:00Z",
           "source": "Yahoo Finance",
           "symbol": "CEZ.PR"
         },
         {
-          "title": "Interroll Appoints Thomas Cebulla as Chief Operations Office",
-          "link": "https://finance.yahoo.com/technology/articles/interroll-appoints-thomas-cebulla-chief-000144769.html?.tsrc=rss",
-          "publishedAt": "2026-12-17T00:01:44Z",
+          "title": "Sogeclair: Voting rights as at 2026/11/30",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sogeclair-voting-rights-2026-11-164600569.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:46:00Z",
           "source": "Yahoo Finance",
           "symbol": "CEZ.PR"
         },
         {
-          "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
-          "link": "https://finance.yahoo.com/technology/articles/vector-ces-2027-open-ecosystem-185500393.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:55:00Z",
+          "title": "Wood Pulp Market Forecast to Grow from $177.9 Billion (2026) to $219.7 Billion by 2031, Profiling Suzano, Stora Enso, UPM-Kymmene & 12 Other Key Players",
+          "link": "https://finance.yahoo.com/markets/commodities/articles/wood-pulp-market-forecast-grow-154600440.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T15:46:00Z",
           "source": "Yahoo Finance",
           "symbol": "CEZ.PR"
         }
@@ -10295,10 +10223,6 @@
       "sector": "Finance",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-16",
-          "close": 1000.0
-        },
         {
           "date": "2026-06-17",
           "close": 996.0
@@ -10802,27 +10726,31 @@
         {
           "date": "2026-12-15",
           "close": 984.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 996.5
         }
       ],
       "news": [
         {
-          "title": "NCC (OM:NCC B) Stock Looks Fairly Valued As Its 89% Run Cools",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ncc-om-ncc-b-stock-221149087.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T22:11:49Z",
+          "title": "Saba Capital Reaches Agreement With The Henderson Smaller Companies Investment Trust plc",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/saba-capital-reaches-agreement-henderson-180100435.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T18:01:00Z",
           "source": "Yahoo Finance",
           "symbol": "KOMB.PR"
         },
         {
-          "title": "MARTELA CORPORATION’S FINANCIAL INFORMATION IN 2027",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/martela-corporation-financial-information-2027-140000248.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T14:00:00Z",
+          "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aubay-cgi-announce-proposal-combine-113000878.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T11:30:00Z",
           "source": "Yahoo Finance",
           "symbol": "KOMB.PR"
         },
         {
-          "title": "Minutes of the annual general meeting on 16 December 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/minutes-annual-general-meeting-16-135700497.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T13:57:00Z",
+          "title": "Fejl i indre værdi i Investeringsforeningen Sparinvest",
+          "link": "https://finance.yahoo.com/news/fejl-indre-v-rdi-investeringsforeningen-110200395.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T11:02:00Z",
           "source": "Yahoo Finance",
           "symbol": "KOMB.PR"
         }
@@ -10835,10 +10763,6 @@
       "sector": "Finance",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-16",
-          "close": 198.0
-        },
         {
           "date": "2026-06-17",
           "close": 194.9
@@ -11342,6 +11266,10 @@
         {
           "date": "2026-12-15",
           "close": 175.3
+        },
+        {
+          "date": "2026-12-16",
+          "close": 178.5
         }
       ],
       "news": [
@@ -11375,10 +11303,6 @@
       "sector": "Polovodiče (EU)",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 1867.83
-        },
         {
           "date": "2026-06-18",
           "close": 1929.68
@@ -11886,23 +11810,23 @@
       ],
       "news": [
         {
-          "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-          "link": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
-          "publishedAt": "2026-12-17T02:17:00Z",
+          "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-rise-4-61-175720285.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T17:57:20Z",
           "source": "Yahoo Finance",
           "symbol": "ASML"
         },
         {
-          "title": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T16:27:08Z",
+          "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-undervalued-171522397.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T17:15:22Z",
           "source": "Yahoo Finance",
           "symbol": "ASML"
         },
         {
-          "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
-          "link": "https://www.tikr.com/blog/netherlands-plans-to-lobby-trump-against-a-chip-bill-asml-expected-about-20-of-its-2026-sales-from-china?ref=yahoofinance&tlnk=yf-261216-4xx55375&.tsrc=rss",
-          "publishedAt": "2026-12-16T15:36:43Z",
+          "title": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-n-v-asml-165601233.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T16:56:01Z",
           "source": "Yahoo Finance",
           "symbol": "ASML"
         }
@@ -11915,10 +11839,6 @@
       "sector": "Technologie (EU)",
       "assetType": "STOCK",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 158.79
-        },
         {
           "date": "2026-06-18",
           "close": 155.22
@@ -12426,6 +12346,13 @@
       ],
       "news": [
         {
+          "title": "Kyndryl accelerates agentic AI innovation with the Autonomous Enterprise",
+          "link": "https://finance.yahoo.com/technology/ai/articles/kyndryl-accelerates-agentic-ai-innovation-170000284.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T17:00:00Z",
+          "source": "Yahoo Finance",
+          "symbol": "SAP"
+        },
+        {
           "title": "Global Sports Analytics Market 2026-2034 by Sport, Component, Deployment, End User, Country, and Company, Featuring Agile Sports Analytics, Chyron, HCL Technologies, iSportsAnalysis, Oracle, SAP and More",
           "link": "https://finance.yahoo.com/media-advertising/articles/global-sports-analytics-market-2026-155900822.html?.tsrc=rss",
           "publishedAt": "2026-12-16T15:59:00Z",
@@ -12438,13 +12365,6 @@
           "publishedAt": "2026-12-16T14:00:00Z",
           "source": "Yahoo Finance",
           "symbol": "SAP"
-        },
-        {
-          "title": "SAP (XTRA:SAP) Moves 800,000 Payroll Records Onto Its S4HANA Private Cloud",
-          "link": "https://finance.yahoo.com/technology/ai/articles/sap-xtra-sap-moves-800-171433002.html?.tsrc=rss",
-          "publishedAt": "2026-12-15T17:14:33Z",
-          "source": "Yahoo Finance",
-          "symbol": "SAP"
         }
       ]
     },
@@ -12455,10 +12375,6 @@
       "sector": "ETF · Celý svět",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-16",
-          "close": 164.16
-        },
         {
           "date": "2026-06-17",
           "close": 164.64
@@ -12978,6 +12894,10 @@
         {
           "date": "2026-12-15",
           "close": 161.92
+        },
+        {
+          "date": "2026-12-16",
+          "close": 161.68
         }
       ],
       "news": []
@@ -12989,10 +12909,6 @@
       "sector": "ETF · USA (S&P 500)",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-16",
-          "close": 699.68
-        },
         {
           "date": "2026-06-17",
           "close": 698.02
@@ -13512,6 +13428,10 @@
         {
           "date": "2026-12-15",
           "close": 699.46
+        },
+        {
+          "date": "2026-12-16",
+          "close": 699.12
         }
       ],
       "news": []
@@ -13523,10 +13443,6 @@
       "sector": "ETF · Vyspělý svět",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-16",
-          "close": 124.12
-        },
         {
           "date": "2026-06-17",
           "close": 124.21
@@ -14046,6 +13962,10 @@
         {
           "date": "2026-12-15",
           "close": 124.33
+        },
+        {
+          "date": "2026-12-16",
+          "close": 124.04
         }
       ],
       "news": []
@@ -14057,10 +13977,6 @@
       "sector": "ETF · USA (S&P 500)",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 740.96
-        },
         {
           "date": "2026-06-18",
           "close": 746.74
@@ -14568,23 +14484,23 @@
       ],
       "news": [
         {
-          "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
-          "link": "https://247wallst.com/investing/2026/12/16/your-target-date-fund-gets-safer-at-65-as-the-wsj-reports-your-brokerage-account-got-riskier-without-you-touching-it/?.tsrc=rss",
-          "publishedAt": "2026-12-16T22:28:56Z",
+          "title": "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/6-p-500-stocks-helped-130000823.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T13:00:00Z",
           "source": "Yahoo Finance",
           "symbol": "SPY"
         },
         {
-          "title": "Can the Santa Claus Rally Break Its Three-Year Losing Streak?",
-          "link": "https://www.marketbeat.com/articles/can-the-santa-claus-rally-break-its-three-year-losing-streak/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "publishedAt": "2026-12-16T16:30:00Z",
+          "title": "Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/value-stocks-etfs-top-growth-120000643.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T12:00:00Z",
           "source": "Yahoo Finance",
           "symbol": "SPY"
         },
         {
-          "title": "The S&P 500 Is Down Nearly 9% in a Month and Jim Cramer Has a Rule for Buying the Dip",
-          "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-down-nearly-9-in-a-month-and-jim-cramer-has-a-rule-for-buying-the-dip/?.tsrc=rss",
-          "publishedAt": "2026-12-16T14:47:07Z",
+          "title": "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
+          "link": "https://247wallst.com/investing/etf/2026/12/17/the-dows-etf-pays-monthly-its-checks-range-from-0-11-to-1-41-a-share-and-that-matters-for-retirees/?.tsrc=rss",
+          "publishedAt": "2026-12-17T22:33:07Z",
           "source": "Yahoo Finance",
           "symbol": "SPY"
         }
@@ -14597,10 +14513,6 @@
       "sector": "ETF · Technologie",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 722.51
-        },
         {
           "date": "2026-06-18",
           "close": 740.62
@@ -15108,23 +15020,23 @@
       ],
       "news": [
         {
-          "title": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
-          "link": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/?.tsrc=rss",
-          "publishedAt": "2026-12-16T20:33:35Z",
+          "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T18:14:13Z",
           "source": "Yahoo Finance",
           "symbol": "QQQ"
         },
         {
-          "title": "Why Stocks Are Slipping into a Bear Market – and 4 Inverse ETFs You Can Use to Protect Yourself and Profit",
-          "link": "https://www.barchart.com/story/news/9317030/why-stocks-are-slipping-into-a-bear-market-and-4-inverse-etfs-you-can-use-to-protect-yourself-and-profit?.tsrc=rss",
-          "publishedAt": "2026-12-16T20:18:12Z",
+          "title": "XLK, QQQ And VOO: Count The Stocks, Not Funds",
+          "link": "https://www.trefis.com/stock/xlk/articles/635536/voo-qqq-and-xlk-do-you-own-816-000-of-the-same-three-stocks/2026-12-17?.tsrc=rss",
+          "publishedAt": "2026-12-17T15:41:50Z",
           "source": "Yahoo Finance",
           "symbol": "QQQ"
         },
         {
-          "title": "Dario Amodei’s Anthropic Joins the Nasdaq-100 on December 21. Why QQQ Owners Already Have More ANT Exposure Than They Think.",
-          "link": "https://www.barchart.com/story/news/9315529/dario-amodeis-anthropic-joins-the-nasdaq-100-on-december-21-why-qqq-owners-already-have-more-ant-exposure-than-they-think?.tsrc=rss",
-          "publishedAt": "2026-12-16T18:30:10Z",
+          "title": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday",
+          "link": "https://www.trefis.com/stock/qqq/articles/635630/coreweave-joined-qqq-at-118-in-june-friday-the-fund-must-sell-near-47/2026-12-17?.tsrc=rss",
+          "publishedAt": "2026-12-17T15:18:49Z",
           "source": "Yahoo Finance",
           "symbol": "QQQ"
         }
@@ -15137,10 +15049,6 @@
       "sector": "ETF · Celý trh USA",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 365.76
-        },
         {
           "date": "2026-06-18",
           "close": 369.99
@@ -15678,10 +15586,6 @@
       "assetType": "ETF",
       "history": [
         {
-          "date": "2026-06-17",
-          "close": 31.93
-        },
-        {
           "date": "2026-06-18",
           "close": 31.86
         },
@@ -16188,23 +16092,23 @@
       ],
       "news": [
         {
+          "title": "SCHD Dividend ETF: How Much Could a $10,000 Investment Generate by 2030?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/schd-dividend-etf-much-could-141506236.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T14:15:06Z",
+          "source": "Yahoo Finance",
+          "symbol": "SCHD"
+        },
+        {
+          "title": "SCHD Or BND: Where Should $1 Million Sit?",
+          "link": "https://www.trefis.com/stock/schd/articles/635853/schd-or-bnd-where-should-1-million-sit/2026-12-17?.tsrc=rss",
+          "publishedAt": "2026-12-17T12:19:39Z",
+          "source": "Yahoo Finance",
+          "symbol": "SCHD"
+        },
+        {
           "title": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
           "link": "https://www.fool.com/investing/2026/12/16/schds-top-consumer-holdings-look-like-buys-for-2027/?.tsrc=rss",
           "publishedAt": "2026-12-16T16:52:01Z",
-          "source": "Yahoo Finance",
-          "symbol": "SCHD"
-        },
-        {
-          "title": "A 65-Year-Old Will Retire With $750,000 and a $2,400 Monthly Social Security Check. Here’s How Much More Income the Portfolio Can Add Each Month",
-          "link": "https://247wallst.com/personal-finance/2026/12/16/a-65-year-old-will-retire-with-750000-and-a-2400-monthly-social-security-check-heres-how-much-more-income-the-portfolio-can-add-each-month/?.tsrc=rss",
-          "publishedAt": "2026-12-16T13:35:01Z",
-          "source": "Yahoo Finance",
-          "symbol": "SCHD"
-        },
-        {
-          "title": "YieldMax® ETFs Announces Quarterly Distribution for the U.S. Stocks Target Double Distribution ETF (DDDD)",
-          "link": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-quarterly-distribution-115500724.html?.tsrc=rss",
-          "publishedAt": "2026-12-16T11:55:00Z",
           "source": "Yahoo Finance",
           "symbol": "SCHD"
         }
@@ -16217,10 +16121,6 @@
       "sector": "ETF · Zlato",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 388.6
-        },
         {
           "date": "2026-06-18",
           "close": 387.12
@@ -16735,16 +16635,16 @@
           "symbol": "GLD"
         },
         {
-          "title": "Gold Miners Promise More Bang Than Gold Itself. Retirees Should Know It Works in Both Directions.",
-          "link": "https://247wallst.com/personal-finance/2026/12/14/gold-miners-promise-more-bang-than-gold-itself-retirees-should-know-it-works-in-both-directions/?.tsrc=rss",
-          "publishedAt": "2026-12-14T15:00:49Z",
+          "title": "In 2016, Billionaire Stanley Druckenmiller Said Gold Was His Largest Currency Bet. $100,000 in Gold Then Nearly Tripled and Held Up in the 2020 and 2022 Selloffs",
+          "link": "https://247wallst.com/personal-finance/2026/12/17/in-2016-billionaire-stanley-druckenmiller-said-gold-was-his-largest-currency-bet-100000-in-gold-then-nearly-tripled-and-held-up-in-the-2020-and-2022-selloffs/?.tsrc=rss",
+          "publishedAt": "2026-12-17T23:38:00Z",
           "source": "Yahoo Finance",
           "symbol": "GLD"
         },
         {
-          "title": "What a Gold Dealer’s “Spread” Is, and Why It Decides Whether a Retiree Ever Breaks Even",
-          "link": "https://247wallst.com/personal-finance/2026/12/15/what-a-gold-dealers-spread-is-and-why-it-decides-whether-a-retiree-ever-breaks-even/?.tsrc=rss",
-          "publishedAt": "2026-12-15T15:00:48Z",
+          "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
+          "link": "https://247wallst.com/investing/2026/12/17/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-3/?.tsrc=rss",
+          "publishedAt": "2026-12-17T14:25:09Z",
           "source": "Yahoo Finance",
           "symbol": "GLD"
         }
@@ -16757,10 +16657,6 @@
       "sector": "ETF · Dluhopisy USA",
       "assetType": "ETF",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 86.33
-        },
         {
           "date": "2026-06-18",
           "close": 86.75
@@ -17268,9 +17164,16 @@
       ],
       "news": [
         {
-          "title": "Worried About What Comes Next for the Stock Market? The TLT ETF Is a Great ‘Shock Absorber.’",
-          "link": "https://www.barchart.com/story/news/9138416/worried-about-what-comes-next-for-the-stock-market-the-tlt-etf-is-a-great-shock-absorber?.tsrc=rss",
-          "publishedAt": "2026-12-04T12:30:03Z",
+          "title": "Rebound in Risk-On Weighs on Treasuries",
+          "link": "https://finance.yahoo.com/m/48cc5497-e152-3d8a-9eec-f21caa21f465/rebound-in-risk-on-weighs-on.html?.tsrc=rss",
+          "publishedAt": "2026-12-17T20:30:58Z",
+          "source": "Yahoo Finance",
+          "symbol": "TLT"
+        },
+        {
+          "title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
+          "link": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/?.tsrc=rss",
+          "publishedAt": "2026-12-17T10:11:13Z",
           "source": "Yahoo Finance",
           "symbol": "TLT"
         },
@@ -17278,13 +17181,6 @@
           "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
           "link": "https://www.trefis.com/stock/spy/articles/631251/jobless-claims-went-from-208-000-to-6-1-million-in-4-weeks-what-would-a-bioterror-attack-d/2026-12-16?.tsrc=rss",
           "publishedAt": "2026-12-16T18:08:32Z",
-          "source": "Yahoo Finance",
-          "symbol": "TLT"
-        },
-        {
-          "title": "Treasuries Outperforming Stocks as S&P 500 Ratio Hits Lowest Since June",
-          "link": "https://beincrypto.com/treasuries-outperforming-stocks-sp-500-ratio/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "publishedAt": "2026-12-16T02:00:00Z",
           "source": "Yahoo Finance",
           "symbol": "TLT"
         }
